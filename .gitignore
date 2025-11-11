@@ -1,0 +1,80 @@
+# ==========================
+# 🔹 PYTHON BACKEND IGNORE
+# ==========================
+
+# Virtual environments
+.venv/
+venv/
+env/
+backend/.venv/
+backend/venv/
+backend/env/
+
+# Compiled Python files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+
+# Database and temporary files
+backend/veritas.db
+*.db
+*.sqlite3
+
+# Alembic cache
+backend/alembic/__pycache__/
+
+# Environment variables
+.env
+backend/.env
+
+# Uploads / runtime data
+backend/uploads/
+*.log
+
+# ==========================
+# 🔹 NODE / FRONTEND IGNORE
+# ==========================
+
+# Node modules & build artifacts
+frontend/node_modules/
+frontend/.next/
+.next/
+dist/
+build/
+
+# Environment files
+frontend/.env.local
+frontend/.env.development
+frontend/.env.production
+frontend/.env
+
+# npm & yarn logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ==========================
+# 🔹 GENERAL / OS FILES
+# ==========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Backup files
+*.bak
+*.tmp
+
+# ==========================
+# 🔹 PROJECT SPECIFIC
+# ==========================
+# Ignore large data or generated content
+data/
+datasets/
+notebooks/
+backend/__pycache__/
+frontend/out/
